@@ -1,0 +1,10 @@
+Verificação em 28/11/2026
+
+python -m unittest discover -s tests -v
+13 testes; 0 falhas; 0 erros.
+
+Sintaxe Python: 51 ficheiros analisados com ast.parse, sem erros.
+
+Os testes cobrem lógica de galeria, métricas, limiares, partições, concorrência com modelos simulados e logging. Não são testes de inferência nem de reconhecimento com fotografias.
+
+Inferência real NÃO executada: dependências indisponíveis; instalação bloqueada por HTTP 403. Executar scripts/verificar_instalacao.py no computador de destino.

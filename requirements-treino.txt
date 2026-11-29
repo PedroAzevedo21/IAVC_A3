@@ -1,0 +1,8 @@
+-r requirements.txt
+# Instalar apenas para repetir treino/conversão, não para executar a aplicação.
+torch>=2.2,<2.6
+torchvision>=0.17,<0.21
+scipy>=1.11,<1.15
+scikit-image>=0.22,<0.25
+gdown>=5,<6
+# RetinaFace ResNet50 histórico: retina-face e TensorFlow, opcionais.

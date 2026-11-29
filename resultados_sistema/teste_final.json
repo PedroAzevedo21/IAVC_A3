@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "detector": "scrfd",
+    "model": "multitarefa",
+    "gallery_mode": "clusters",
+    "smoothing": false
+  },
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_logical": 12,
+  "provider": "CPUExecutionProvider",
+  "cpu_note": "100% = um núcleo; pode ultrapassar 100%. GPU não utilizada.",
+  "latency_note": "Desde retorno de cap.read até submissão a imshow; exclui exposição, buffers do driver e scan-out.",
+  "warmup_note": "Primeiras 5 atualizações de cada cenário excluídas dos percentis.",
+  "scenarios": {
+    "nao_classificado": {
+      "total_updates": 790,
+      "measured_updates": 785,
+      "latency_ms": {
+        "median": 86.1354999942705,
+        "p95": 112.3771200189367,
+        "max": 152.83689997158945
+      },
+      "det_ms": {
+        "median": 26.097800000570714,
+        "p95": 30.597300012595948,
+        "max": 54.734300007112324
+      },
+      "analysis_ms": {
+        "median": 23.155199945904315,
+        "p95": 28.817599988542497,
+        "max": 69.44709992967546
+      },
+      "update_fps": {
+        "median": 18.757045651452756,
+        "p95": 35.63289282439014,
+        "max": 56.43882316785734
+      },
+      "cpu_percent": {
+        "median": 680.4,
+        "p95": 806.5,
+        "max": 1250.0
+      },
+      "rss_mb": {
+        "median": 243.953125,
+        "p95": 248.05859375,
+        "max": 252.73828125
+      }
+    }
+  }
+}

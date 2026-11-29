@@ -1,0 +1,14 @@
+{
+  "multitarefa.onnx": "fe985ca5fdbbd12025dd6fd876965fddb0c6c8cc52e95d90f2e4243ba7160d27",
+  "expr_hsemotion_b0.onnx": "2e986c9c90ef833a895e5216adfe00f47bc36b671cc330331991e44cd2fc82d1",
+  "genderage_ft_reg.onnx": "381d89f1ae1e979f061dc00dbd66dd18256f31dff9c1027f2559db891b5c3b1b",
+  "expr_hsemotion_b2.onnx": "7eda76888a9893cafdcf8d4bea585fd857625cb86cdd07fc5df4dd242d298a7f",
+  "genderage.onnx": "4fde69b1c810857b88c64a335084f1c3fe8f01246c9a191b48c7bb756d6652fb",
+  "retinaface_mv1_0.25.onnx": "b7a7acab55e104dce6f32cdfff929bd83946da5cd869b9e2e9bdffafd1b7e4a5",
+  "genderage_ft_cls.onnx": "fd985f474b0dfe18dc35d5be65ff4eab4815186eeacf136f08e7981f95b306ec",
+  "genderage_ft_dldl.onnx": "d82252d5e94d16c94e340ce05139cabe1b2d1b5146e29379a02efca987e6f68c",
+  "det_500m.onnx": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+  "fairface_res34.onnx": "6040f46ef9161ebcc930b93bf68331ef9d1f47c8b2189a89eac08cec7bfb2610",
+  "w600k_mbf.onnx": "9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f",
+  "genderage_ft_ordinal.onnx": "4e9d37aab1c96226373ce29617b39db1f43e64d86d0231759666d9eacab546eb"
+}

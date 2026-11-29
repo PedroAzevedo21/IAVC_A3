@@ -1,0 +1,11 @@
+{
+  "opencv": "4.11.0",
+  "onnx": "1.17.0",
+  "onnxruntime": "1.21.1",
+  "checks": [
+    "batch de duas caras: formas e normalização corretas",
+    "8 configurações de módulos: saídas equivalentes; ramos excluídos do subgrafo",
+    "SCRFD: imagem vazia sem caras",
+    "worker: frame e resultado sincronizados; alteração invalida resultados"
+  ]
+}
